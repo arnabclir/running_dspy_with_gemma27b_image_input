@@ -23,7 +23,7 @@ try:
     # Setup Gemma
     gemma_client = dspy.LM(
         model="gemini/gemma-3-27b-it",
-        api_key="AIzaSyAuAsuPM3l0zA40tWfonxJdoyEOdrUWbk0",
+        api_key="no",
         max_tokens=1024,
         temperature=0.1,
         use_structured_output=False,

@@ -146,7 +146,7 @@ def metric_with_vision_feedback(example, pred, *_):
             vision_lm = dspy.LM(
                 api_base="https://openrouter.ai/api/v1",
                 model="openai/openai/gpt-5-mini",  # Vision-capable model
-                api_key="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",
+                api_key="no",
                 max_tokens= 20000,
                 temperature= 1
             )
