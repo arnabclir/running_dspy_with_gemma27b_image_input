@@ -1,0 +1,3 @@
+{
+  "extraction_instructions": "Look at this PAN card image and extract the following information in JSON format:\n\n{\"name\": \"...\", \"date_of_birth\": \"YYYY-MM-DD\", \"id_number\": \"...\"}\n\nRules:\n- name: Full name of the cardholder\n- date_of_birth: Date in YYYY-MM-DD format\n- id_number: PAN number (format: 5 letters, 4 numbers, 1 letter)\n- Use null for fields not visible\n- Return ONLY valid JSON, no other text"
+}
